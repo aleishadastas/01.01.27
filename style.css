@@ -164,3 +164,24 @@ body {
     opacity: 1;
     visibility: visible;
 }
+
+
+/* iOS Safari */
+.badge-video video::-webkit-media-controls {
+    display: none !important;
+    -webkit-appearance: none;
+}
+
+.badge-video video::-webkit-media-controls-start-playback-button {
+    display: none !important;
+    -webkit-appearance: none;
+}
+
+.badge-video video::-webkit-media-controls-overlay-play-button {
+    display: none !important;
+    -webkit-appearance: none;
+}
+
+.badge-video video::-webkit-media-controls-enclosure {
+    display: none !important;
+}
