@@ -152,20 +152,3 @@ async function updateLocalInfo() {
 
 updateLocalInfo();
 
-
-// Splash screen transition
-window.addEventListener('load', () => {
-
-    playSplashVideo();
-
-    setTimeout(() => {
-
-        document.getElementById('splash-screen')
-            .classList.add('fade-out');
-
-        document.getElementById('main-content')
-            .classList.add('fade-in');
-
-    }, 2500);
-
-});
