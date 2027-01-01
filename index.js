@@ -163,6 +163,6 @@ window.addEventListener('load', () => {
         document.getElementById('main-content')
             .classList.add('fade-in');
 
-    }, 3000);
+    }, 2500);
 
 });
