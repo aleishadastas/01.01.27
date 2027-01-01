@@ -1,0 +1,166 @@
+@font-face {
+  font-family: 'Suisse';
+  src: url('SuisseIntl-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'Suisse', sans-serif;
+  font-size: small;
+}
+
+.music-info {
+  position: fixed;
+  bottom:2%;
+  /* transform: translateY(10%); */
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-bottom: 2%;
+}
+
+.music-info img {
+    display: block;
+    margin-bottom: 1.5em;
+}
+
+.custom-player {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#play-pause-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    appearance: none;
+}
+
+#play-pause-btn:hover {
+    opacity: 0.6;
+}
+
+#play-pause-btn:focus {
+    outline: none;
+}
+
+#tracklist-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    appearance: none;
+}
+
+#tracklist-toggle:hover {
+    opacity: 0.6;
+}
+
+#tracklist-toggle:focus {
+    outline: none;
+}
+
+/* #tracklist{
+    color: grey;
+} */
+
+#mix-name{
+    color: grey;
+}
+
+.top-info {
+    position: fixed;
+    top: 3%;
+    right: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.datetime {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    gap: 0;
+}
+
+.badge-video {
+    width: 7%;
+    aspect-ratio: 0.91 / 1.3;
+    margin: 1em 0 0 0;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse 65% 90%,
+        black 45%,
+        rgba(0,0,0,0.85) 60%,
+        rgba(0,0,0,0.5) 75%,
+        rgba(0,0,0,0.15) 88%,
+        transparent 100%
+    );
+
+    mask-image: radial-gradient(
+        ellipse 65% 90%,
+        black 45%,
+        rgba(0,0,0,0.85) 60%,
+        rgba(0,0,0,0.5) 75%,
+        rgba(0,0,0,0.15) 88%,
+        transparent 100%
+    );
+}
+
+.badge-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;}
+
+/* Splash screen */
+#splash-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 1s ease, visibility 1s;
+}
+
+/* Splash badge */
+#splash-screen .badge-video {
+    width: clamp(100px, 15vw, 250px);
+    aspect-ratio: 0.91 / 1.3;
+    margin: 0;
+}
+
+/* Main page initially hidden */
+#main-content {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1.2s ease;
+}
+
+/* Transition classes */
+#splash-screen.fade-out {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#main-content.fade-in {
+    opacity: 1;
+    visibility: visible;
+}

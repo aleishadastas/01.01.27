@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>01.01.27</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="Assets/favicon.png" sizes="32x32">
+    </head>
+    <body>
+    <!-- Splash screen -->
+    <div id="splash-screen">
+        <div class="badge-video">
+            <video src="Assets/Badge.mp4" autoplay muted loop playsinline></video>
+        </div>
+    </div>
+
+    <!-- Main website -->
+    <div id="main-content">
+
+        <div class="top-info">
+            <div class="datetime">
+                <span id="live-date"></span>
+                <span id="live-clock"></span>
+                <div id="live-temperature">--°</div>
+            </div>
+        </div>
+
+        <div class="music-info">
+        <img src="Assets/Whip.jpg" alt="Descriptive text for the image" height="80">
+        <div id="mix-name">01.01.27</div>
+          <!-- SoundCloud iframe-->
+        <iframe
+        id="sc-widget"
+        width="100%"
+        height="166"
+        scrolling="no"
+        frameborder="no"
+        allow="autoplay"
+        style="display: none;"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2468205714&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+        </iframe>
+
+    <!-- MP3 Player UI -->
+<div class="custom-player">
+    <button id="play-pause-btn">Play</button>
+    /
+    <span id="time-display">00:00</span>
+</div>
+<br>
+<div class="tracklist-container">
+    <button id="tracklist-toggle">Hide Tracklist</button>
+    <div id="tracklist">
+            01. Hot Summer – Betty Hammerschlag&nbsp;&nbsp;/&nbsp;
+            02. It's Only a Matter of Acceleration Now – Lamin Fofana&nbsp;&nbsp;/&nbsp;
+            03. Swan – SSiege&nbsp;&nbsp;/&nbsp;
+            04. Toni Childs - Dreamer (Moonlight & Valentino Soundtrack)&nbsp;&nbsp;/&nbsp;
+            05. Domina – Maurizio (Carl Craig's Mind Mix)&nbsp;&nbsp;/&nbsp;
+            06. Sleepwalker – SY3&nbsp;&nbsp;/&nbsp;
+            07. u all the time - Tirzah&nbsp;&nbsp;/&nbsp;
+            08 . Dial 274 - Skee Mask&nbsp;&nbsp;/&nbsp;
+            09. Heima - Fergus Jones (feat. Huerco S. & James K)&nbsp;&nbsp;/&nbsp;
+            10. 4LL MY LOVE (WASN'T ENOUGH) - Saya Gray&nbsp;&nbsp;/&nbsp;
+            11. Smith & Mighty – Hold On (Strange Mix)&nbsp;&nbsp;/&nbsp;
+            12. We Climb the Wired Fences – The Radio Dept.&nbsp;&nbsp;/&nbsp;
+            13. Co-cu* Cosmica – Cocu*&nbsp;&nbsp;/&nbsp;
+            14. Soothe (Chicane's Cyanide Ride Dub [Edit])&nbsp;&nbsp;/&nbsp;
+            15. Silent Now – Andrea&nbsp;&nbsp;/&nbsp;
+            16. Houses Tilting Towards the Sea – Hood
+    </div>
+</div>
+        <script src="https://w.soundcloud.com/player/api.js"></script>
+        <script src="index.js"></script>
+    </body>
+</html>
