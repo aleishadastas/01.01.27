@@ -185,3 +185,12 @@ body {
 .badge-video video::-webkit-media-controls-enclosure {
     display: none !important;
 }
+
+#splash-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+    outline: none;
+}

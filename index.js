@@ -152,8 +152,28 @@ async function updateLocalInfo() {
 
 updateLocalInfo();
 
+
+// Splash screen autoplay
+const splashVideo = document.getElementById('splash-video');
+
+splashVideo.muted = true;
+splashVideo.defaultMuted = true;
+splashVideo.playsInline = true;
+
+function playSplashVideo() {
+    splashVideo.play().catch(error => {
+        console.log('Video autoplay blocked:', error);
+    });
+}
+
+playSplashVideo();
+
+splashVideo.addEventListener('loadeddata', playSplashVideo);
+
 // Splash screen transition
 window.addEventListener('load', () => {
+
+    playSplashVideo();
 
     setTimeout(() => {
 
